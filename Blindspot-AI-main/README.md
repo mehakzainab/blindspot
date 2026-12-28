@@ -100,7 +100,7 @@ cd frontend && npm test && npm run typecheck && npm run build
 
 ## Known limitations
 
-This is a hackathon-scale local application: there is no authentication/multi-tenant support, storage uses local JSON with in-process locking (not a transactional database), and it is not intended to be exposed as a public multi-user service without additional hardening. See [`backend/README.md`](backend/README.md#known-limitations) for the complete list.
+This is a  local application: there is no authentication/multi-tenant support, storage uses local JSON with in-process locking (not a transactional database), and it is not intended to be exposed as a public multi-user service without additional hardening. See [`backend/README.md`](backend/README.md#known-limitations) for the complete list.
 
 ## License
 
